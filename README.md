@@ -42,6 +42,8 @@ Starting a conversation with someone new can feel awkward when you do not know w
 
 For an existing deployment, rerun the updated `supabase/schema.sql` in the Supabase SQL Editor for likes, friend activity previews, and unread profile updates. See the setup guide for details.
 
+For presentations, open `presentation/` on the same host as the site. Sign in to an existing account to show its actual profile, then use the arrows to switch between the level-up and interest-discovery slides. This separate view does not edit profile content, though loading the embedded site still runs its normal session and background synchronization. The featured showcase must be configured on the profile beforehand.
+
 Run the automated tests with:
 
 ```sh

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#091220">
+    <title>LifeUp | Presentation mode</title>
+    <link rel="stylesheet" href="presentation.css">
+    <script src="presentation.js" defer></script>
+  </head>
+  <body>
+    <header class="presentation-header">
+      <a class="brand" href="../index.html#/profile"><span class="brand-mark">L</span> life<span>up</span></a>
+      <span class="header-label">PRESENTATION MODE</span>
+      <a class="back-link" href="../index.html#/profile">Back to LifeUp ↗</a>
+    </header>
+
+    <main class="presentation">
+      <div class="presentation-topline">
+        <p class="eyebrow">THE IDEA BEHIND LIFEUP</p>
+        <span id="slideCount" aria-live="polite">01 / 02</span>
+      </div>
+      <div class="heading-row">
+        <div>
+          <h1 id="slideTitle">Turn progress into motivation.</h1>
+          <p id="slideSubtitle" class="subtitle">A little game design can make everyday moments feel worth celebrating.</p>
+        </div>
+        <nav class="slide-controls" aria-label="Presentation slides">
+          <button type="button" id="previousSlide" aria-label="Previous slide">←</button>
+          <button type="button" id="nextSlide" aria-label="Next slide">→</button>
+        </nav>
+      </div>
+
+      <section id="interestPoints" class="talking-points" aria-label="Interest discovery talking points" hidden>
+        <span class="points-label">WHY IT MATTERS</span>
+        <ul>
+          <li>Featured interests and recent activities make it easy to spot shared interests at a glance.</li>
+          <li>Those shared interests give people a natural starting point for conversation.</li>
+        </ul>
+      </section>
+
+      <div class="live-label"><span></span> LIVE PROFILE <span class="live-note">Your actual LifeUp profile</span></div>
+      <div class="profile-frame-wrap">
+        <iframe id="profileFrame" title="LifeUp profile presentation" src="../index.html#/profile"></iframe>
+      </div>
+      <p class="frame-help" id="frameHelp">Sign in and complete your profile in the window above if needed. Your existing profile data is used; this view does not edit it.</p>
+      <p class="frame-error" id="frameError" role="alert" hidden>Could not display the profile. Serve the site over HTTP and open this page from the same site, or <a href="../index.html#/profile">open LifeUp directly</a>.</p>
+
+      <section id="levelPoints" class="talking-points" aria-label="Level up talking points">
+        <span class="points-label">WHY IT MATTERS</span>
+        <ul>
+          <li>Unlock achievements to earn XP and level up.</li>
+          <li>Claiming rewards celebrates progress and gives people a reason to keep their profile up to date.</li>
+        </ul>
+      </section>
+
+      <footer class="presentation-footer">
+        <span>Collect moments. Connect people.</span>
+        <span>Use ← and → to switch slides</span>
+      </footer>
+    </main>
+  </body>
+</html>
